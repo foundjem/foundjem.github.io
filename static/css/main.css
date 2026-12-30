@@ -1419,3 +1419,137 @@ img { max-width: 100%; display: block; }
     font-size: 0.95rem;
     line-height: 1.55;
   }
+
+
+    .math-showcase {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+    gap: 1.1rem;
+    margin: 1.25rem 0;
+  }
+
+  .math-card {
+    background: linear-gradient(180deg, rgba(37, 99, 235, 0.04), transparent 42%), var(--card-bg, #ffffff);
+    border: 1px solid rgba(100, 116, 139, 0.25);
+    border-radius: 14px;
+    padding: 1.15rem 1.25rem;
+    box-shadow: 0 8px 24px rgba(15, 23, 42, 0.05);
+  }
+
+  .math-card__meta {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 0.45rem;
+    font-size: 0.75rem;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+  }
+
+  .math-tag {
+    color: #2563eb;
+    font-weight: 700;
+  }
+
+  .math-code {
+    color: #64748b;
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  }
+
+  .math-card h3 {
+    margin: 0 0 0.65rem;
+    font-size: 1.05rem;
+  }
+
+  .math-formula {
+    padding: 0.75rem 0.85rem;
+    margin: 0.5rem 0 0.75rem;
+    border-radius: 10px;
+    background: rgba(15, 23, 42, 0.04);
+    border-left: 3px solid #2563eb;
+    overflow-x: auto;
+  }
+
+  .math-card p {
+    margin: 0;
+    font-size: 0.92rem;
+    line-height: 1.55;
+    opacity: 0.9;
+  }
+
+  .regime-diagram {
+    margin-top: 1.25rem;
+    padding: 1rem 1.15rem;
+    border-radius: 14px;
+    border: 1px dashed rgba(37, 99, 235, 0.45);
+    background: rgba(37, 99, 235, 0.03);
+  }
+
+  .regime-diagram__header {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-bottom: 0.85rem;
+    font-size: 0.9rem;
+  }
+
+  .regime-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+    gap: 0.75rem;
+  }
+
+  .regime-cell {
+    padding: 0.85rem 0.95rem;
+    border-radius: 10px;
+    border: 1px solid rgba(100, 116, 139, 0.22);
+    background: rgba(255, 255, 255, 0.75);
+  }
+
+  .regime-title {
+    display: block;
+    font-weight: 700;
+    margin-bottom: 0.25rem;
+  }
+
+  .regime-cell small {
+    color: #475569;
+    line-height: 1.4;
+    display: block;
+  }
+  .pipeline-strip {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.6rem;
+    margin: 0.9rem 0 1.1rem;
+  }
+
+  .pipeline-node {
+    flex: 1 1 180px;
+    padding: 0.75rem 0.9rem;
+    border-radius: 10px;
+    border: 1px solid rgba(100, 116, 139, 0.25);
+    background: var(--surface, rgba(37, 99, 235, 0.04));
+  }
+
+  .pipeline-node strong {
+    display: block;
+    font-size: 0.92rem;
+    margin-bottom: 0.2rem;
+  }
+
+  .pipeline-node small {
+    color: #475569;
+    font-size: 0.82rem;
+  }
+
+  .pipeline-arrow {
+    color: #2563eb;
+    font-weight: 700;
+    font-size: 1.1rem;
+  }
+
+
+  
