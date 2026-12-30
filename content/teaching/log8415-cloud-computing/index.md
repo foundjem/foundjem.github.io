@@ -32,17 +32,51 @@ materials:
 ### Service Models & Shared Responsibility
 Cloud offerings (IaaS, PaaS, SaaS, Serverless/FaaS, and SDN) shift control-plane ownership and operational risk between provider and tenant:
 
-+-------------------------------------------------------------------+
-| Tenant Responsibility   | IaaS        | PaaS        | SaaS / FaaS |
-+-------------------------+-------------+-------------+-------------+
-| Data, Auth & App Logic  |   Tenant    |   Tenant    |   Tenant*   |
-| Runtime & Frameworks    |   Tenant    |  Provider   |  Provider   |
-| OS Kernel & Patching    |   Tenant    |  Provider   |  Provider   |
-| Hypervisor / MicroVM    |  Provider   |  Provider   |  Provider   |
-| Physical Compute/Net/DC |  Provider   |  Provider   |  Provider   |
-+-------------------------+-------------+-------------+-------------+
-*Tenant still governs access policies, key management, and data classification.
-
+<div class="matrix-wrap">
+  <table class="resp-matrix">
+    <thead>
+      <tr>
+        <th scope="col">Layer / Responsibility</th>
+        <th scope="col">IaaS</th>
+        <th scope="col">PaaS</th>
+        <th scope="col">SaaS / FaaS</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Data, Auth &amp; App Logic</td>
+        <td><span class="badge badge--tenant">Tenant</span></td>
+        <td><span class="badge badge--tenant">Tenant</span></td>
+        <td><span class="badge badge--shared">Tenant*</span></td>
+      </tr>
+      <tr>
+        <td>Runtime &amp; Frameworks</td>
+        <td><span class="badge badge--tenant">Tenant</span></td>
+        <td><span class="badge badge--provider">Provider</span></td>
+        <td><span class="badge badge--provider">Provider</span></td>
+      </tr>
+      <tr>
+        <td>OS Kernel &amp; Patching</td>
+        <td><span class="badge badge--tenant">Tenant</span></td>
+        <td><span class="badge badge--provider">Provider</span></td>
+        <td><span class="badge badge--provider">Provider</span></td>
+      </tr>
+      <tr>
+        <td>Hypervisor / MicroVM</td>
+        <td><span class="badge badge--provider">Provider</span></td>
+        <td><span class="badge badge--provider">Provider</span></td>
+        <td><span class="badge badge--provider">Provider</span></td>
+      </tr>
+      <tr>
+        <td>Physical Compute / Net / DC</td>
+        <td><span class="badge badge--provider">Provider</span></td>
+        <td><span class="badge badge--provider">Provider</span></td>
+        <td><span class="badge badge--provider">Provider</span></td>
+      </tr>
+    </tbody>
+  </table>
+  <p class="matrix-note">*Tenant still governs access policies, key management, and data classification.</p>
+</div>
 
 ### Virtualization Theory & Isolation Trade-Offs
 Virtualization decouples hardware resources from guest execution via trap-and-emulate, hardware-assisted extensions (Intel VT-x / AMD-V), paravirtualization, and lightweight sandboxing:
