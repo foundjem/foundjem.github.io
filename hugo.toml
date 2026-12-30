@@ -1,4 +1,4 @@
-baseURL: 'https://foundjem.github.io/'
+baseURL = "https://foundjem.github.io/"
 languageCode = "en-US"
 title = "TrustainAI"
 disableKinds = ["taxonomy", "term"]
