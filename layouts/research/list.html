@@ -7,7 +7,7 @@
 
   <h2 style="font-size:1.25rem; margin-bottom:1rem;">Selected Projects</h2>
 
-  {{ range .Site.Data.projects }}
+  {{ range hugo.Data.projects }}
   <article class="card">
     <div style="display:flex; flex-wrap:wrap; gap:0.5rem; align-items:center; margin-bottom:0.35rem;">
       {{ range .tags }}
@@ -24,7 +24,7 @@
   <h2 style="font-size:1.25rem; margin:2.5rem 0 1.25rem;">Research Timeline</h2>
 
   <div class="timeline">
-    {{ range .Site.Data.timeline }}
+    {{ range hugo.Data.timeline }}
     <div class="timeline-item">
       <div class="timeline-year">{{ .year }}</div>
       <span class="timeline-type">{{ .type }}</span>

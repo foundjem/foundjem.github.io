@@ -30,7 +30,7 @@
   </div>
 
   <div class="pubs-timeline" id="pubs-timeline">
-    {{ $pubs := sort .Site.Data.publications "year" "desc" }}
+    {{ $pubs := sort hugo.Data.publications "year" "desc" }}
     {{ $years := slice }}
     {{ range $pubs }}
       {{ $years = $years | append (printf "%v" .year) }}

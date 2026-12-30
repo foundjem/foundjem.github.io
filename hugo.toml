@@ -1,5 +1,5 @@
 baseURL = "https://foundjem.github.io/"
-languageCode = "en-US"
+locale = "en-US"
 title = "TrustainAI"
 disableKinds = ["taxonomy", "term"]
 

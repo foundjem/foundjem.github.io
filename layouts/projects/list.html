@@ -5,44 +5,58 @@
     <p>Research lines, their status and the papers and code behind them.</p>
   </header>
 
+  {{- with hugo.Data.projects -}}
   <div class="projects-grid">
-    {{ range .Site.Data.projects }}
+    {{- range . -}}
     <article class="project-card">
       <p class="project-status">
-        {{ .status }}{{ with .funder }}, {{ . }}{{ end }}
+        {{ .status }}{{- with .funder }}, {{ . }}{{- end -}}
       </p>
       <h2 class="project-title">{{ .title }}</h2>
       <p class="project-desc">{{ .description }}</p>
 
-      {{ with .tags }}
+      {{- with .tags -}}
       <div class="project-tags">
-        {{ range . }}
+        {{- range . -}}
           <span class="project-tag">{{ . }}</span>
-        {{ end }}
+        {{- end -}}
       </div>
-      {{ end }}
+      {{- end -}}
 
-      {{ with .papers }}
+      {{- with .papers -}}
       <ul class="project-papers">
-        {{ range . }}
+        {{- range . -}}
         <li>
-          <a href="{{ .url }}">{{ .title }}</a>
-          <span class="project-paper-year">({{ .year }})</span>
+          {{- $href := .url -}}
+          {{- if and $href (hasPrefix $href "/") -}}
+            {{- $href = relURL $href -}}
+          {{- end -}}
+          {{- if $href -}}
+            <a href="{{ $href }}">{{ .title }}</a>
+          {{- else -}}
+            {{ .title }}
+          {{- end -}}
+          {{- with .year -}}
+            <span class="project-paper-year">({{ . }})</span>
+          {{- end -}}
         </li>
-        {{ end }}
+        {{- end -}}
       </ul>
-      {{ end }}
+      {{- end -}}
 
+      {{- if or .code .site -}}
       <div class="project-actions">
-        {{ with .code }}
-          <a class="pub-btn" href="{{ . }}" target="_blank" rel="noopener">Code</a>
-        {{ end }}
-        {{ with .site }}
-          <a class="pub-btn" href="{{ . }}" target="_blank" rel="noopener">Project site</a>
-        {{ end }}
+        {{- with .code -}}
+          <a class="pub-btn" href="{{ . | safeURL }}" target="_blank" rel="noopener noreferrer">Code</a>
+        {{- end -}}
+        {{- with .site -}}
+          <a class="pub-btn" href="{{ . | safeURL }}" target="_blank" rel="noopener noreferrer">Project site</a>
+        {{- end -}}
       </div>
+      {{- end -}}
     </article>
-    {{ end }}
+    {{- end -}}
   </div>
+  {{- end -}}
 </div>
 {{ end }}
