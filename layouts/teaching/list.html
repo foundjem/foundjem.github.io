@@ -1,0 +1,36 @@
+{{ define "main" }}
+<div class="container">
+  <header class="page-header">
+    <h1>{{ .Title }}</h1>
+    {{ with .Description }}<p>{{ . }}</p>{{ end }}
+  </header>
+
+  <div class="prose">
+    {{ .Content }}
+  </div>
+
+  <div class="grid-2" style="margin-top: 1.5rem;">
+    {{ range .Pages }}
+    <article class="card">
+      <p class="meta">
+        {{ with .Params.level }}{{ . }}{{ end }}{{ if and .Params.level .Params.term }} · {{ end }}{{ with .Params.term }}{{ . }}{{ end }}
+      </p>
+      <h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
+      {{ with .Params.summary }}
+      <p>{{ . }}</p>
+      {{ end }}
+      {{ with .Params.tags }}
+      <div style="margin-top: 0.65rem;">
+        {{ range . }}
+        <span class="tag">{{ . }}</span>
+        {{ end }}
+      </div>
+      {{ end }}
+      <div class="resource-buttons">
+        <a href="{{ .RelPermalink }}" class="btn btn-sm">Course &amp; Materials</a>
+      </div>
+    </article>
+    {{ end }}
+  </div>
+</div>
+{{ end }}

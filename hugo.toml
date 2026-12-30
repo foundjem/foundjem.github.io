@@ -1,0 +1,52 @@
+baseURL: 'https://foundjem.github.io/'
+languageCode = "en-US"
+title = "TrustainAI"
+disableKinds = ["taxonomy", "term"]
+
+[params]
+  tagline = "Trustworthy & Sustainable AI for Critical & Software Ecosystems"
+  description = "Postdoctoral research at Mila and Polytechnique Montréal with Hydro-Québec on trustworthy AI, agentic AI security, and empirical software engineering for critical infrastructure and software ecosystems (TS-AI)."
+  author = "Armstrong Foundjem"
+  affiliation = "Mila — Quebec AI Institute & Polytechnique Montréal (with Hydro-Québec)"
+  email = "foundjem@ieee.org"
+  github = "https://github.com/foundjem"
+  scholar = "https://scholar.google.ca/citations?hl=en&view_op=list_works&gmla=AN_4Zu9us_O8BWehUsa6UYVQSZhFC9uj9rWeGzneuuxo3lc7e0e7tnjwBsaPQyPv-oJ3YGQQmYNQVj0lgUM7k70WPL4D&user=0cVPd2QAAAAJ"
+  linkedin = "https://www.linkedin.com/in/foundjem"
+  ORCID = "https://orcid.org/0000-0001-6356-1938"
+  lab_short = "TS-AI"
+  lab_full = "Trustworthy and Sustainable AI Ecosystems"
+
+[markup]
+  [markup.goldmark]
+    [markup.goldmark.renderer]
+      unsafe = true
+
+[[menu.main]]
+  name = "About"
+  url = "/about/"
+  weight = 1
+
+[[menu.main]]
+  name = "Projects"
+  url = "/projects/"
+  weight = 2
+
+[[menu.main]]
+  name = "Publications"
+  url = "/publications/"
+  weight = 3
+
+[[menu.main]]
+  name = "Talks"
+  url = "/talks/"
+  weight = 4
+
+[[menu.main]]
+  name = "Teaching"
+  url = "/teaching/"
+  weight = 5
+
+[[menu.main]]
+  name = "Contact"
+  url = "/contact/"
+  weight = 6

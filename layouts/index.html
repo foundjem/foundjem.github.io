@@ -1,0 +1,61 @@
+{{ define "main" }}
+<section class="container" style="padding-top: 1.5rem;">
+  {{ .Content }}
+</section>
+
+
+
+<section class="container">
+  <h2 style="font-size:1.3rem; margin-bottom:0.75rem; text-align:center;">Research Pillars</h2>
+  <div class="focus-grid">
+    <div class="focus-card">
+      <i class="fas fa-shield-halved"></i>
+      <h3>Secure Agentic AI</h3>
+      <p>Lifecycle-aware threat models, adaptive security evaluation, and defenses for autonomous and multi-agent systems.</p>
+    </div>
+    <div class="focus-card">
+      <i class="fas fa-gears"></i>
+      <h3>Foundation Models &amp; Assurance</h3>
+      <p>Adversarial and distributional robustness, calibrated evaluation, and reliable benchmarking for LLMs, RAG, and AI software.</p>
+    </div>
+    <div class="focus-card">
+      <i class="fas fa-bolt"></i>
+      <h3>Critical Infrastructure &amp; Grids</h3>
+      <p>Assuring AI and operational technology in high-consequence environments, including electric power systems and software supply chains.</p>
+    </div>
+    <div class="focus-card">
+      <i class="fas fa-leaf"></i>
+      <h3>Sustainable AI Governance</h3>
+      <p>Energy and carbon efficiency, socio-technical accountability, and measurable assurance across the system lifecycle.</p>
+    </div>
+  </div>
+</section>
+
+<section class="container" style="margin-top: 2.5rem;">
+  <h2 style="font-size:1.25rem; margin-bottom:1rem;">Featured Publications</h2>
+  {{ $featured := where .Site.Data.publications "selected" true }}
+  {{ range sort $featured "year" "desc" }}
+  <article class="card">
+    <p class="meta" style="color:var(--primary); font-weight:600; text-transform:uppercase; font-size:0.78rem; letter-spacing:0.04em;">
+      {{ .venue }} · {{ .year }}
+    </p>
+    <h3>{{ .title }}</h3>
+    <p class="meta">{{ .authors }}</p>
+    {{ partial "resource-buttons.html" . }}
+  </article>
+  {{ end }}
+  <p style="margin-top:0.75rem;">
+    <a href="{{ "publications/" | relURL }}">All publications →</a>
+  </p>
+</section>
+
+<section class="container" style="margin-top: 2rem; margin-bottom: 2rem;">
+  <div class="card" style="text-align:center; padding:1.5rem;">
+    <p style="font-weight:600; margin-bottom:0.75rem;">Interested in collaborating?</p>
+    <div class="hero-actions">
+      <a href="{{ "contact/" | relURL }}" class="btn btn-primary">Get in Touch</a>
+      <a href="{{ "projects/" | relURL }}" class="btn btn-outline">View Research</a>
+    </div>
+  </div>
+</section>
+{{ end }}

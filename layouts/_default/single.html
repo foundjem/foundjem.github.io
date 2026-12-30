@@ -1,0 +1,12 @@
+{{ define "main" }}
+<div class="container">
+  {{ if not .Content }}
+    <header class="page-header">
+      <h1>{{ .Title }}</h1>
+    </header>
+    <p style="color:var(--text-muted);">This page has no content yet.</p>
+  {{ else }}
+    {{ .Content }}
+  {{ end }}
+</div>
+{{ end }}

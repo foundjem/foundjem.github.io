@@ -1,0 +1,48 @@
+{{ define "main" }}
+<div class="container projects-page">
+  <header class="page-header">
+    <h1>Projects</h1>
+    <p>Research lines, their status and the papers and code behind them.</p>
+  </header>
+
+  <div class="projects-grid">
+    {{ range .Site.Data.projects }}
+    <article class="project-card">
+      <p class="project-status">
+        {{ .status }}{{ with .funder }}, {{ . }}{{ end }}
+      </p>
+      <h2 class="project-title">{{ .title }}</h2>
+      <p class="project-desc">{{ .description }}</p>
+
+      {{ with .tags }}
+      <div class="project-tags">
+        {{ range . }}
+          <span class="project-tag">{{ . }}</span>
+        {{ end }}
+      </div>
+      {{ end }}
+
+      {{ with .papers }}
+      <ul class="project-papers">
+        {{ range . }}
+        <li>
+          <a href="{{ .url }}">{{ .title }}</a>
+          <span class="project-paper-year">({{ .year }})</span>
+        </li>
+        {{ end }}
+      </ul>
+      {{ end }}
+
+      <div class="project-actions">
+        {{ with .code }}
+          <a class="pub-btn" href="{{ . }}" target="_blank" rel="noopener">Code</a>
+        {{ end }}
+        {{ with .site }}
+          <a class="pub-btn" href="{{ . }}" target="_blank" rel="noopener">Project site</a>
+        {{ end }}
+      </div>
+    </article>
+    {{ end }}
+  </div>
+</div>
+{{ end }}

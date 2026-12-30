@@ -1,0 +1,11 @@
+<footer class="site-footer">
+  <div class="container">
+    <p>© {{ now.Year }} {{ .Site.Params.author }} · {{ .Site.Title }}</p>
+    <p class="footer-links">
+      <a href="{{ .Site.Params.github }}" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a>
+<a href="{{ .Site.Params.scholar }}" target="_blank" rel="noopener" aria-label="Google Scholar"><i class="fas fa-graduation-cap"></i></a>
+<a href="{{ .Site.Params.linkedin }}" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+<a href="mailto:{{ .Site.Params.email }}" aria-label="Email"><i class="fas fa-envelope"></i></a>
+    </p>
+  </div>
+</footer>

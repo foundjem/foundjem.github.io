@@ -1,0 +1,93 @@
+{{ define "main" }}
+<div class="container pubs-page">
+  <header class="page-header">
+    <h1>Publications</h1>
+    <p>Filter by type or topic, or search titles, authors and venues.</p>
+  </header>
+
+  <div class="pubs-toolbar">
+    <input type="search" id="pub-search" class="pubs-search" placeholder="Search" autocomplete="off">
+    <button type="button" class="btn btn-outline" id="download-all-bib">Download all BibTeX</button>
+  </div>
+
+  <div class="pubs-filters">
+    <div class="filter-row" id="type-filters">
+      <button type="button" class="chip active" data-type="all">All types</button>
+      <button type="button" class="chip" data-type="Journal">Journal</button>
+      <button type="button" class="chip" data-type="Conference">Conference</button>
+      <button type="button" class="chip" data-type="Tool">Tool</button>
+      <button type="button" class="chip" data-type="Workshop">Workshop</button>
+    </div>
+    <div class="filter-row" id="topic-filters">
+      <button type="button" class="chip active" data-topic="all">All topics</button>
+      <button type="button" class="chip" data-topic="Assurance">Assurance</button>
+      <button type="button" class="chip" data-topic="Automotive">Automotive</button>
+      <button type="button" class="chip" data-topic="ML safety">ML safety</button>
+      <button type="button" class="chip" data-topic="Monitoring">Monitoring</button>
+      <button type="button" class="chip" data-topic="Tooling">Tooling</button>
+      <button type="button" class="chip" data-topic="Verification">Verification</button>
+    </div>
+  </div>
+
+  <div class="pubs-timeline" id="pubs-timeline">
+    {{ $pubs := sort .Site.Data.publications "year" "desc" }}
+    {{ $years := slice }}
+    {{ range $pubs }}
+      {{ $years = $years | append (printf "%v" .year) }}
+    {{ end }}
+    {{ $years = uniq $years }}
+
+    {{ range $years }}
+      {{ $year := . }}
+      <div class="pubs-year-group" data-year="{{ $year }}">
+        <div class="pubs-year-marker">
+          <span class="pubs-year-dot"></span>
+          <span class="pubs-year-label">{{ $year }}</span>
+        </div>
+        <div class="pubs-year-items">
+          {{ range $pubs }}
+            {{ if eq (printf "%v" .year) $year }}
+            <article class="pub-card"
+              data-type="{{ .type }}"
+              data-topics="{{ delimit .topics "," }}"
+              data-search="{{ .title }} {{ .authors }} {{ .venue }} {{ .type }}">
+              <div class="pub-card-meta">
+                <span class="pub-type pub-type-{{ lower .type }}">{{ .type }}{{ with .venue }}, {{ . }}{{ end }}</span>
+              </div>
+              <h3 class="pub-card-title">{{ .title }}</h3>
+              <p class="pub-card-authors">{{ .authors }}</p>
+              {{ with .abstract }}
+              <details class="pub-abstract">
+                <summary>Abstract</summary>
+                <p>{{ . }}</p>
+              </details>
+              {{ end }}
+              <div class="pub-card-actions">
+                {{ with .bib }}
+                  <a class="pub-btn" href="{{ printf "bib/%s" . | relURL }}" download>BibTeX</a>
+                  <button type="button" class="pub-btn pub-copy-bib" data-bib="{{ printf "bib/%s" . | relURL }}">Copy BibTeX</button>
+                {{ end }}
+                {{ with .pdf }}
+                  <a class="pub-btn" href="{{ . }}" target="_blank" rel="noopener">Paper (PDF)</a>
+                {{ end }}
+                {{ with .slides }}
+                  <a class="pub-btn" href="{{ . }}" target="_blank" rel="noopener">Slides (PDF)</a>
+                {{ end }}
+                {{ with .video }}
+                  <a class="pub-btn" href="{{ . }}" target="_blank" rel="noopener">Video</a>
+                {{ end }}
+                {{ with .code }}
+                  <a class="pub-btn" href="{{ . }}" target="_blank" rel="noopener">Code</a>
+                {{ end }}
+              </div>
+            </article>
+            {{ end }}
+          {{ end }}
+        </div>
+      </div>
+    {{ end }}
+  </div>
+
+  <p id="pubs-empty" class="pubs-empty" hidden>No publications match your filters.</p>
+</div>
+{{ end }}

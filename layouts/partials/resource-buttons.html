@@ -1,0 +1,33 @@
+{{ $venue  := .venue_url  | default .venue }}
+{{ $slides := .slides_url | default .slides | default .pdf }}
+{{ $video  := .video_url  | default .video }}
+{{ $repo   := .repo_url   | default .repo   | default .code }}
+
+{{ if or $venue $slides $video $repo }}
+<div class="resource-buttons" style="margin-top: 0.85rem; display: flex; flex-wrap: wrap; gap: 0.5rem;">
+  {{ with $venue }}
+    {{ $ext := or (hasPrefix . "http://") (hasPrefix . "https://") }}
+    <a class="btn btn-sm" href="{{ if $ext }}{{ . }}{{ else }}{{ . | relURL }}{{ end }}" target="_blank" rel="noopener">
+      <i class="fas fa-arrow-up-right-from-square"></i> Venue
+    </a>
+  {{ end }}
+  {{ with $slides }}
+    {{ $ext := or (hasPrefix . "http://") (hasPrefix . "https://") }}
+    <a class="btn btn-sm btn-outline" href="{{ if $ext }}{{ . }}{{ else }}{{ . | relURL }}{{ end }}" target="_blank" rel="noopener">
+      <i class="fas fa-file-pdf"></i> PDF Slides
+    </a>
+  {{ end }}
+  {{ with $video }}
+    {{ $ext := or (hasPrefix . "http://") (hasPrefix . "https://") }}
+    <a class="btn btn-sm btn-outline" href="{{ if $ext }}{{ . }}{{ else }}{{ . | relURL }}{{ end }}" target="_blank" rel="noopener">
+      <i class="fas fa-video"></i> Video
+    </a>
+  {{ end }}
+  {{ with $repo }}
+    {{ $ext := or (hasPrefix . "http://") (hasPrefix . "https://") }}
+    <a class="btn btn-sm btn-outline" href="{{ if $ext }}{{ . }}{{ else }}{{ . | relURL }}{{ end }}" target="_blank" rel="noopener">
+      <i class="fab fa-github"></i> GitHub Repo
+    </a>
+  {{ end }}
+</div>
+{{ end }}

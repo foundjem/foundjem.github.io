@@ -1,0 +1,139 @@
+- title: "Multi-Agent AI Framework for Threat Mitigation and Resilience in Machine Learning Systems"
+  authors: "A. Foundjem, L. Tidjon, L. Da Silva, F. Khomh"
+  venue: "ACM Transactions on Software Engineering and Methodology (TOSEM)"
+  year: 2026
+  type: Journal
+  topics: ["Agentic AI", "Cybersecurity", "Threat Modeling", "ML Security"]
+  abstract: "The first lifecycle-centric threat framework for ML systems, implemented as a multi-agent retrieval-augmented pipeline that extracts attacker tactics, techniques, and procedures from 300+ articles into an ontology-driven threat graph grounded in 93 threats (MITRE ATLAS, AI Incident Database, literature) and an analysis of 854 repositories."
+  doi: "10.1145/3780095"
+  pdf: null
+  code: null
+  selected: true
+  role: "First author: study design, data collection, analysis, and paper writing."
+
+- title: "CRAYON: Supporting the Elicitation of Pluralistic Normative Requirements for Autonomous Systems"
+  authors: "L. Abodinar, P. Adubi, R. Ayad, B. Hogedez, I. Standen, B. Townsend, A. Foundjem, F. Khomh, L. Marsso"
+  venue: "Requirements Engineering (RE 2026)"
+  year: 2026
+  type: Conference
+  topics: ["Requirements Engineering", "Agentic AI", "Normative Requirements"]
+  abstract: "A method for eliciting pluralistic normative requirements for autonomous systems, addressing how to capture and reconcile competing norms during requirements engineering for trustworthy agentic AI. Best Paper Award."
+  doi: "10.1109/RE68928.2026.00009"
+  pdf: null
+  code: null
+  selected: true
+  role: "Co-author; mentored/supervised the first author: formal analysis and writing."
+
+- title: "Adversarial Attack Classification and Robustness Testing for Large Language Models for Code"
+  authors: "Y. Liu, A. Foundjem, F. Khomh, H. Li"
+  venue: "Empirical Software Engineering"
+  year: 2025
+  type: Journal
+  topics: ["Adversarial ML", "Code LLMs", "Robustness"]
+  abstract: "A systematic classification of adversarial attacks against large language models for code, together with a corresponding robustness evaluation methodology."
+  doi: "10.1007/s10664-025-10693-3"
+  pdf: null
+  code: null
+  selected: true
+  role: "Co-author; mentored/supervised the first author."
+
+- title: "Risk Management for Mitigating Benchmark Failure Modes: BenchRisk"
+  authors: "S. McGregor, V. Tashev, A. Foundjem, A. Ramasethu, C. Knotz, H. Frase, K. Chen"
+  venue: "NeurIPS 2025 (Datasets and Benchmarks Track)"
+  year: 2025
+  type: Conference
+  topics: ["AI Benchmarks", "Risk Management", "Evaluation"]
+  abstract: "Analysis of 26 popular AI benchmarks identifying 57 potential failure modes and proposing 196 corresponding mitigation strategies. Open-source metaevaluation benchmark."
+  url: "https://neurips.cc/virtual/2025/loc/san-diego/poster/121587"
+  pdf: null
+  code: null
+  selected: true
+  role: "Core contributor: study design, benchmark analysis and scoring, failure-mode analysis and metrics design."
+
+- title: "An Empirical Study of Testing Machine Learning in the Wild"
+  authors: "M. Openja, F. Khomh, A. Foundjem, Z. M. Jiang, M. Abidi, A. E. Hassan"
+  venue: "ACM Transactions on Software Engineering and Methodology (TOSEM)"
+  year: 2024
+  type: Journal
+  topics: ["ML Testing", "Empirical SE", "Assurance"]
+  abstract: "Fine-grained empirical study of ML testing across 11 open-source ML/DL projects revealing critical gaps in gray/white-box testing and security/privacy testing."
+  doi: "10.1145/3680463"
+  arxiv: "2312.12604"
+  pdf: null
+  code: null
+  selected: true
+  role: "Co-author; mentored/supervised the first author."
+
+- title: "Deep Learning Model Reuse in the HuggingFace Community: Challenges, Benefits and Trends"
+  authors: "M. Taraghi, G. Dorcelus, A. Foundjem, F. Tambon, F. Khomh"
+  venue: "SANER"
+  year: 2024
+  type: Conference
+  topics: ["Model Reuse", "Supply Chain", "HuggingFace"]
+  abstract: "Empirical study of how practitioners reuse pre-trained deep learning models in the HuggingFace ecosystem, highlighting adoption benefits, supply-chain challenges, and trends relevant to AI security."
+  doi: "10.1109/SANER60148.2024.00059"
+  pdf: null
+  code: null
+  selected: true
+  role: "Co-author; mentored/co-supervised first and second authors."
+
+- title: "A Grounded Theory of Cross-community SECOs: Feedback Diversity vs. Synchronization"
+  authors: "A. Foundjem, E. E. Eghan, B. Adams"
+  venue: "IEEE Transactions on Software Engineering"
+  year: 2023
+  type: Journal
+  topics: ["Software Ecosystems", "Sustainability", "Grounded Theory"]
+  abstract: "Grounded-theory study of socio-technical dynamics across 21 OpenStack distributions analyzing mailing-list threads, bug reports, and features."
+  doi: "10.1109/TSE.2023.3313875"
+  pdf: null
+  code: null
+  selected: true
+  role: "First author."
+
+- title: "A Mixed-methods Analysis of Micro-collaborative Coding Practices in OpenStack"
+  authors: "A. Foundjem, E. Constantinou, T. Mens, B. Adams"
+  venue: "Empirical Software Engineering"
+  year: 2022
+  type: Journal
+  topics: ["Open Source", "Collaboration", "Empirical SE"]
+  abstract: "Mixed-methods analysis of micro-collaborative coding practices in the OpenStack ecosystem."
+  pdf: null
+  code: null
+  selected: false
+  role: "First author."
+
+- title: "Release Synchronization in Software Ecosystems"
+  authors: "A. Foundjem, B. Adams"
+  venue: "Empirical Software Engineering"
+  year: 2021
+  type: Journal
+  topics: ["Release Engineering", "Software Ecosystems"]
+  abstract: "Empirical study of release synchronization practices in software ecosystems, with a focus on OpenStack."
+  pdf: null
+  code: null
+  selected: false
+  role: "First author."
+
+- title: "Onboarding vs. Diversity, Productivity, and Quality: Empirical Study of the OpenStack Ecosystem"
+  authors: "A. Foundjem, E. E. Eghan, B. Adams"
+  venue: "ICSE"
+  year: 2021
+  type: Conference
+  topics: ["Onboarding", "Diversity", "Software Ecosystems"]
+  abstract: "Empirical study examining the relationship between onboarding practices, diversity, productivity, and quality in the OpenStack ecosystem."
+  pdf: null
+  code: null
+  selected: true
+  role: "First author."
+
+- title: "Broadcast vs. Unicast Review Technology: Does It Matter?"
+  authors: "A. Foundjem, F. Khomh, B. Adams"
+  venue: "ICST"
+  year: 2017
+  type: Conference
+  topics: ["Code Review", "Empirical SE"]
+  abstract: "Empirical comparison of broadcast versus unicast review technologies."
+  pdf: null
+  code: null
+  selected: false
+  role: "First author."

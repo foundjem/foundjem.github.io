@@ -1,0 +1,62 @@
+- title: "AEGIS-AGENT – High-Fidelity Benchmark for Agentic AI Cyberattacks"
+  status: Active
+  funder: "Mitacs Accelerate / Hydro-Québec"
+  description: "High-fidelity benchmark for systematically evaluating AI-enabled cyberattack capabilities, defensive effectiveness, and operational resilience across critical IT/OT infrastructure (electric power systems)."
+  tags: ["Agentic AI", "Cybersecurity", "Benchmarking", "Critical Infrastructure"]
+  papers:
+    - title: "Multi-Agent AI Framework for Threat Mitigation and Resilience in Machine Learning Systems"
+      year: 2026
+      url: "/publications/"
+  code: null
+  site: null
+
+- title: "CRAYON-de-COULEURS – Collaborative Engineering of Pluralistic Normative Requirements"
+  status: Active
+  funder: null
+  description: "Human-in-the-loop methodology and tool combining LLM-assisted formalization, formal well-formedness analysis, and asynchronous deliberation to elicit and reconcile pluralistic SLEEC normative requirements for autonomous systems (79.5% meaning preservation; 23 additional insufficiency, 2 conflict, and 11 redundancy findings across stakeholders)."
+  tags: ["Requirements Engineering", "Formal Methods", "Autonomous Systems", "SLEEC", "Agentic AI"]
+  papers:
+    - title: "CRAYON: Supporting the Elicitation of Pluralistic Normative Requirements for Autonomous Systems"
+      year: 2026
+      url: "https://doi.org/10.1109/RE68928.2026.00009"
+  code: null
+  site: "https://crayon-de-couleurs-775c1ea36b26.herokuapp.com/"
+
+- title: "Secure & Reliable Foundation Models"
+  status: Grant Approved
+  funder: "Samsung Research / Mila (D-RFA)"
+  description: "Constraint-compliant and consensual decision-making for safe enterprise automation; robustness testing, adversarial evaluation, and security assurance for LLMs, RAG, and AI-enabled software systems."
+  tags: ["Foundation Models", "Robustness", "Adversarial ML", "RAG"]
+  papers:
+    - title: "Adversarial Attack Classification and Robustness Testing for Large Language Models for Code"
+      year: 2025
+      url: "/publications/"
+    - title: "Risk Management for Mitigating Benchmark Failure Modes: BenchRisk"
+      year: 2025
+      url: "/publications/"
+  code: null
+  site: null
+
+- title: "Sustainable AI Ecosystems & Operational Governance"
+  status: Active
+  funder: null
+  description: "Empirical and socio-technical methods connecting software-ecosystem sustainability, supply-chain security, regulatory requirements, and measurable AI assurance throughout the system lifecycle."
+  tags: ["Software Ecosystems", "Sustainability", "Governance", "Supply Chain"]
+  papers:
+    - title: "A Grounded Theory of Cross-community SECOs: Feedback Diversity vs. Synchronization"
+      year: 2023
+      url: "/publications/"
+    - title: "Deep Learning Model Reuse in the HuggingFace Community"
+      year: 2024
+      url: "/publications/"
+  code: null
+  site: null
+
+- title: "Trustworthy Safety-Critical AI (Aviation & Beyond)"
+  status: Completed
+  funder: "DEEL Project"
+  description: "Assurance, robustness, and certifiability of AI in aviation and other safety-critical domains; experiments under distribution shift and adversarial perturbations linked to regulatory requirements."
+  tags: ["Safety-Critical AI", "Assurance", "Aviation", "Certifiability"]
+  papers: []
+  code: null
+  site: null

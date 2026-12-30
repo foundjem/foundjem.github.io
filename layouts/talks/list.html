@@ -1,0 +1,77 @@
+{{ define "main" }}
+{{ $talks := .Params.talks | default hugo.Data.talks }}
+{{ $featured := where $talks "featured" true }}
+
+<div class="container">
+  <header class="page-header">
+    <h1>{{ .Title | default "Talks" }}</h1>
+    <p>{{ .Description | default "Conference presentations, invited seminars, and recorded talks" }}</p>
+  </header>
+
+  {{ with .Content }}
+  <div class="card" style="margin-bottom: 1.5rem;">
+    {{ . }}
+  </div>
+  {{ end }}
+
+  {{ if $featured }}
+  <section class="card" style="margin-bottom: 1.5rem;">
+    <h2>Featured Highlights</h2>
+    <ul>
+      {{ range $featured }}
+      <li>
+        <strong>{{ .event | default .title }}</strong>
+        {{ with .status }} ({{ . }}){{ end }}:
+        {{ .abstract | default .title }}
+      </li>
+      {{ end }}
+    </ul>
+  </section>
+  {{ end }}
+
+  <div class="filter-bar" style="display:flex; flex-wrap:wrap; gap:0.5rem; margin-bottom:1.25rem;">
+    <button type="button" class="btn btn-sm is-active" data-filter="all">All ({{ len $talks }})</button>
+    <button type="button" class="btn btn-sm btn-outline" data-filter="talk">Talks</button>
+    <button type="button" class="btn btn-sm btn-outline" data-filter="tutorial">Tutorials &amp; Labs</button>
+    <button type="button" class="btn btn-sm btn-outline" data-filter="school">Schools</button>
+  </div>
+
+  <div id="talks-list">
+    {{ range $talks }}
+    {{ $kind := lower (.type | default "talk") }}
+    <article class="card" data-kind="{{ $kind }}">
+      <p class="meta" style="color:var(--primary); font-weight:600; font-size:0.8rem;">
+        {{ .type | default "Talk" }}
+        {{ with .status }} · {{ . }}{{ end }}
+        {{ with .date }} · {{ . }}{{ end }}
+      </p>
+      <h3>{{ .title }}</h3>
+      <p class="meta">{{ .event }}{{ with .location }} · {{ . }}{{ end }}</p>
+      {{ with .abstract }}<p>{{ . }}</p>{{ end }}
+      {{ partial "resource-buttons.html" . }}
+    </article>
+    {{ end }}
+  </div>
+</div>
+
+<script>
+(() => {
+  const buttons = document.querySelectorAll('.filter-bar [data-filter]');
+  const cards = document.querySelectorAll('#talks-list [data-kind]');
+  buttons.forEach(btn => {
+    btn.addEventListener('click', () => {
+      const filter = btn.dataset.filter;
+      buttons.forEach(b => b.classList.toggle('btn-outline', b !== btn));
+      cards.forEach(card => {
+        const kind = card.dataset.kind;
+        const match =
+          filter === 'all' ||
+          (filter === 'tutorial' && (kind.includes('tutorial') || kind.includes('lab'))) ||
+          kind.includes(filter);
+        card.style.display = match ? '' : 'none';
+      });
+    });
+  });
+})();
+</script>
+{{ end }}

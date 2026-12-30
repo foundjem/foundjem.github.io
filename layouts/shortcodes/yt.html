@@ -1,0 +1,32 @@
+{{- $id := trim (.Get "id" | default "") " " -}}
+{{- if eq $id "" -}}
+  {{- with .Get "fallback" -}}
+    <p class="meta" style="margin: 1rem 0;">{{ . }}</p>
+  {{- end -}}
+  {{- return -}}
+{{- end -}}
+
+{{- $start := .Get "start" | default 0 -}}
+{{- $title := .Get "title" | default "YouTube video" -}}
+{{- $maxWidth := .Get "max_width" | default "100%" -}}
+{{- $ratio := .Get "ratio" | default "16 / 9" -}}
+{{- $align := .Get "align" | default "center" -}}
+
+{{- $margin := "1.25rem auto" -}}
+{{- if eq $align "left" -}}
+  {{- $margin = "1.25rem auto 1.25rem 0" -}}
+{{- else if eq $align "right" -}}
+  {{- $margin = "1.25rem 0 1.25rem auto" -}}
+{{- end -}}
+
+<div class="video-embed"
+     style="width: 100%; max-width: {{ $maxWidth }}; margin: {{ $margin }}; aspect-ratio: {{ $ratio }}; border-radius: 10px; overflow: hidden; border: 1px solid var(--border, rgba(128,128,128,0.25));">
+  <iframe
+    src="https://www.youtube-nocookie.com/embed/{{ $id }}?start={{ $start }}"
+    title="{{ $title }}"
+    loading="lazy"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+    allowfullscreen
+    style="display: block; width: 100%; height: 100%; border: 0;">
+  </iframe>
+</div>

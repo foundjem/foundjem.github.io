@@ -1,0 +1,90 @@
+- title: "Evaluating and Benchmarking AI-Enabled Cyber Threats and Mitigations in Smart Grids"
+  event: "AAAI 2027 Tutorial/Lab"
+  type: "Tutorial"
+  status: "Upcoming"
+  featured: true
+  date: "February 2027"
+  year: "2027"
+  location: "Montréal, Canada"
+  venue_url: null
+  slides_url: null
+  video_url: "https://www.youtube.com/watch?v=eMlx5fFNoYc&t=1086s"
+  repo_url: null
+  abstract: "Tutorial and lab on evaluating and benchmarking AI-enabled cyber threats and mitigations in smart-grid environments. Status: Accepted."
+  tags:
+    - AAAI 2027
+    - Tutorial
+    - Smart Grids
+    - Cyber Threats
+
+- title: "BenchRisk"
+  event: "NeurIPS 2025"
+  type: "Poster"
+  status: "Delivered"
+  date: "2025"
+  year: "2025"
+  location: "San Diego, USA"
+  venue_url: null
+  slides_url: null
+  video_url: null
+  repo_url: null
+  abstract: "Poster presentation of BenchRisk – risk management for mitigating benchmark failure modes."
+  tags:
+    - NeurIPS 2025
+    - Poster
+    - BenchRisk
+    - Benchmarks
+
+- title: "Multi-Agent Threat Assessment"
+  event: "MobilitAI"
+  type: "Poster"
+  status: "Delivered"
+  date: "2025"
+  year: "2025"
+  location: "Toulouse, France"
+  venue_url: null
+  slides_url: null
+  video_url: null
+  repo_url: null
+  abstract: "Poster on multi-agent threat-assessment framework."
+  tags:
+    - MobilitAI
+    - Poster
+    - Multi-Agent
+    - Threat Assessment
+
+- title: "Quantifying Trust and Open Metrics for Sustainable and Safe AI"
+  event: "UN Open Source Week"
+  type: "Talk"
+  status: "Delivered"
+  date: "2025"
+  year: "2025"
+  location: "New York, USA"
+  venue_url: null
+  slides_url: null
+  video_url: null
+  repo_url: null
+  abstract: "Presentation on quantifying trust and open metrics for sustainable and safe AI."
+  tags:
+    - UN Open Source Week
+    - Talk
+    - Trustworthy AI
+    - Sustainability
+
+- title: "Stakeholder contributions on practical safety benchmarks, AI lifecycle risk, and governance"
+  event: "UN Global Dialogue on AI Governance"
+  type: "Policy Engagement"
+  status: "Delivered"
+  date: "2026"
+  year: "2026"
+  location: "Geneva, Switzerland"
+  venue_url: null
+  slides_url: null
+  video_url: null
+  repo_url: null
+  abstract: "Contributions on practical safety benchmarks, AI lifecycle risk, and governance."
+  tags:
+    - UN Global Dialogue
+    - Policy Engagement
+    - Governance
+    - Safety Benchmarks

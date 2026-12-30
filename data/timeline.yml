@@ -1,0 +1,44 @@
+- year: "2026–present"
+  type: position
+  title: "Postdoc Fellow, Mila – Quebec AI Institute"
+  description: "Mitacs-funded research with Polytechnique Montréal & Hydro-Québec on benchmarking agentic AI-enabled cyberattacks and defensive utility in critical infrastructure (AEGIS-AGENT)."
+
+- year: "2026"
+  type: funding
+  title: "Mitacs Accelerate / Hydro-Québec"
+  description: "Approved collaborative funding $176,666.67 for high-fidelity utility benchmarking of agentic AI cyberattacks."
+
+- year: "2026"
+  type: funding
+  title: "Samsung Research / Mila – D-RFA"
+  description: "Deterministic and Reliable Foundation Agents project (constraint-compliant decision-making for safe enterprise automation)."
+
+- year: "2025"
+  type: publication
+  title: "BenchRisk accepted at NeurIPS 2025"
+  description: "Core contributor to risk-management framework for AI benchmark failure modes."
+
+- year: "2025"
+  type: publication
+  title: "Multi-Agent AI Framework for Threat Mitigation (TOSEM 2026)"
+  description: "First-author lifecycle-centric threat framework for ML systems."
+
+- year: "2022–2025"
+  type: position
+  title: "Postdoctoral Fellow, DEEL Project, Polytechnique Montréal"
+  description: "Assurance, robustness, and certifiability of AI in aviation and safety-critical domains."
+
+- year: "2021"
+  type: position
+  title: "Research Intern, Microsoft Research, Redmond"
+  description: "Analyzed development telemetry involving >500,000 developers; Azure Databricks/Spark pipelines and Power BI dashboards."
+
+- year: "2018–2022"
+  type: education
+  title: "Ph.D., Computing, Queen’s University"
+  description: "Thesis: Software Ecosystem Sustainability – A Socio-Technical Perspective. Supervisor: Prof. Bram Adams."
+
+- year: "2015–2017"
+  type: education
+  title: "M.A.Sc., Computer Engineering (Data Science), Polytechnique Montréal"
+  description: "Thesis on improving reliability of live migration operations in cloud systems."

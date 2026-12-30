@@ -1,0 +1,56 @@
+{{ define "main" }}
+<div class="container">
+  <header class="page-header">
+    <h1>Research</h1>
+    <p>Projects, tools, and research timeline</p>
+  </header>
+
+  <h2 style="font-size:1.25rem; margin-bottom:1rem;">Selected Projects</h2>
+
+  {{ range .Site.Data.projects }}
+  <article class="card">
+    <div style="display:flex; flex-wrap:wrap; gap:0.5rem; align-items:center; margin-bottom:0.35rem;">
+      {{ range .tags }}
+        <span class="tag">{{ . }}</span>
+      {{ end }}
+    </div>
+    <h3>{{ .title }}</h3>
+    <p class="meta">{{ .period }} · {{ .status }}</p>
+    <p>{{ .description }}</p>
+    {{ partial "resource-buttons.html" . }}
+  </article>
+  {{ end }}
+
+  <h2 style="font-size:1.25rem; margin:2.5rem 0 1.25rem;">Research Timeline</h2>
+
+  <div class="timeline">
+    {{ range .Site.Data.timeline }}
+    <div class="timeline-item">
+      <div class="timeline-year">{{ .year }}</div>
+      <span class="timeline-type">{{ .type }}</span>
+      <h3 style="font-size:1.05rem; font-weight:600; margin-bottom:0.3rem;">{{ .title }}</h3>
+      <p style="color:var(--text-muted); font-size:0.95rem;">{{ .description }}</p>
+      {{ with .links }}
+        <div class="resource-buttons">
+          {{ with .bib }}
+            <a class="btn btn-sm" href="{{ printf "bib/%s" . | relURL }}" download>
+              <i class="fas fa-quote-right"></i> BibTeX
+            </a>
+          {{ end }}
+          {{ with .video }}
+            <a class="btn btn-sm" href="{{ . }}" target="_blank" rel="noopener">
+              <i class="fas fa-video"></i> Video
+            </a>
+          {{ end }}
+          {{ with .code }}
+            <a class="btn btn-sm" href="{{ . }}" target="_blank" rel="noopener">
+              <i class="fab fa-github"></i> Code
+            </a>
+          {{ end }}
+        </div>
+      {{ end }}
+    </div>
+    {{ end }}
+  </div>
+</div>
+{{ end }}

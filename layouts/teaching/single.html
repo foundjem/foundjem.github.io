@@ -1,0 +1,45 @@
+{{ define "main" }}
+<div class="container">
+  <header class="page-header">
+    <p class="meta">
+      {{ with .Params.level }}{{ . }}{{ end }}{{ if and .Params.level .Params.term }} · {{ end }}{{ with .Params.term }}{{ . }}{{ end }}
+    </p>
+    <h1>{{ .Title }}</h1>
+    {{ with .Params.summary }}<p>{{ . }}</p>{{ end }}
+  </header>
+
+  {{ with .Params.materials }}
+  <section class="card" style="margin-bottom: 2rem;">
+    <h2 style="font-size: 1.1rem; margin-bottom: 0.75rem;">Course Materials</h2>
+    <ul style="list-style: none; padding: 0; margin: 0; display: grid; gap: 0.6rem;">
+      {{ range . }}
+      <li style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.5rem; align-items: center;">
+        <div>
+          <strong>{{ .title }}</strong>
+          {{ with .type }}<span class="tag" style="margin-left: 0.4rem;">{{ . }}</span>{{ end }}
+        </div>
+        {{ if .url }}
+          {{ $isExternal := or (hasPrefix .url "http://") (hasPrefix .url "https://") }}
+          <a href="{{ if $isExternal }}{{ .url }}{{ else }}{{ .url | relURL }}{{ end }}"
+             class="btn btn-sm"
+             {{ if $isExternal }}target="_blank" rel="noopener"{{ end }}>
+            Open
+          </a>
+        {{ else }}
+          <span style="font-size: 0.82rem; color: var(--text-muted);">Materials pending</span>
+        {{ end }}
+      </li>
+      {{ end }}
+    </ul>
+  </section>
+  {{ end }}
+
+  <div class="prose">
+    {{ .Content }}
+  </div>
+
+  <div style="margin-top: 2rem;">
+    <a href="{{ "teaching/" | relURL }}" class="btn btn-outline">&larr; Back to Teaching</a>
+  </div>
+</div>
+{{ end }}

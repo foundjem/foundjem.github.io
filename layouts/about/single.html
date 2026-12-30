@@ -1,0 +1,90 @@
+{{ define "main" }}
+<div class="container">
+  <header class="page-header">
+    <h1>{{ .Title | default "About" }}</h1>
+    <p>{{ .Description | default "Biography and research agenda" }}</p>
+  </header>
+
+<!-- 
+  <div class="bio-section">
+    <div class="bio-photo-placeholder" title="Add your photo as static/img/avatar.jpg">
+      <img src="{{ "img/avatar.jpg" | relURL }}" alt="Armstrong Foundjem" class="bio-photo">
+    </div>
+    <div class="bio-text">
+      <h1>Armstrong Foundjem</h1>
+      <p class="bio-role">Postdoctoral Fellow (Mila &amp; Polytechnique Montréal, in partnership with Hydro-Québec) &bull; Trustworthy &amp; Sustainable AI for Software Ecosystems (TS-AI)</p>
+      <p>
+        I am a postdoctoral fellow at <strong>Mila</strong> and <strong>Polytechnique Montréal</strong> in
+        partnership with <strong>Hydro-Québec</strong>, working at the intersection of
+        <strong>Trustworthy AI</strong>, <strong>Agentic AI Security</strong>, and
+        <strong>Software Engineering</strong> to assure intelligent systems in safety- and
+        security-critical environments.
+      </p>
+      <div class="bio-actions">
+        <a href="{{ "uploads/CV.pdf" | relURL }}" class="btn btn-primary"><i class="fas fa-download"></i> Download CV</a>
+        <a href="{{ "contact/" | relURL }}" class="btn btn-outline">Contact</a>
+        {{- with .Site.Params.scholar -}}
+        <a href="{{ . }}" class="btn btn-outline" target="_blank" rel="noopener"><i class="fas fa-graduation-cap"></i> Scholar</a>
+        {{- end -}}
+      </div>
+    </div>
+  </div>
+
+  <div class="prose">
+    <p>
+      My research investigates how AI-enabled and agentic systems behave under uncertainty,
+      adversarial conditions, and evolving operational requirements, developing empirical,
+      learning-based, and evidence-driven methods to assess and improve their trustworthiness.
+      Combining graph-based machine learning, adversarial evaluation, threat modeling, software
+      analytics, and mixed-methods research, my work spans foundation models, agentic AI,
+      LLM/RAG evaluation, and AI-enabled software ecosystems, with applications in critical
+      infrastructure&mdash;including electric power systems&mdash;and aerospace.
+    </p>
+    <p>
+      <strong>Research Vision.</strong> My long-term goal is to advance an
+      <strong>evidence-driven science of AI assurance</strong> that bridges trustworthiness
+      requirements with the observable, systematically evaluated behavior of AI-enabled systems
+      across the system lifecycle.
+    </p>
+    <p>
+      <strong>TrustainAI (TS-AI)</strong> focuses on measuring and advancing
+      <strong>trustworthiness</strong> and <strong>sustainability</strong> in AI-driven software
+      ecosystems. I am also a core contributor to the <strong>MLCommons</strong> and
+      <strong>DEEL</strong> ecosystems, and actively contribute to the scientific community as a
+      reviewer and program committee member for leading venues&mdash;including ICSE, EMSE, TOSEM,
+      NeurIPS, AAAI, SANER, and MSR&mdash;as well as an international judge mentoring emerging
+      researchers.
+    </p>
+  </div>
+-->
+
+  {{ with .Content }}
+  <div class="prose" style="margin-top: 1.5rem;">
+    {{ . }}
+  </div>
+  {{ end }}
+
+
+<!-- Contact Information 
+  {{- $email := .Site.Params.email -}}
+  {{- $github := .Site.Params.github -}}
+  {{- $scholar := .Site.Params.scholar -}}
+  {{- if or $email $github $scholar -}}
+  <h2 style="margin: 2rem 0 1rem; font-size: 1.2rem;">Contact</h2>
+  <p class="prose">
+    {{- with $email -}}
+    Email: <a href="mailto:{{ . }}">{{ . }}</a><br>
+    {{- end -}}
+    {{- with $github -}}
+    GitHub: <a href="{{ . }}" target="_blank" rel="noopener">Profile</a><br>
+    {{- end -}}
+    {{- with $scholar -}}
+    Google Scholar: <a href="{{ . }}" target="_blank" rel="noopener">Profile</a>
+    {{- end -}}
+  </p>
+  {{- end -}}
+  -->
+
+  
+</div>
+{{ end }}
