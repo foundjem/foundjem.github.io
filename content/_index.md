@@ -53,12 +53,14 @@ title: "Home"
 </div>
 <div class="marquee-v" style="height: 4.5rem; width: 100%; max-width: 100%; color: var(--primary, #1c09c2);">
   <div class="marquee-v__track">
-    <div> Armstrong Foundjem, Ph.D. </div>
-    <div>Applied Research Scientist &mdash;  Mila</div>
+    <div>Armstrong Foundjem, Ph.D., SMIEEE</div>
+    <div>Queen's Computing, '22</div>
+    <div>Applied Research Scientist &mdash; Mila</div>
     <div>AI for Cybersecurity</div>
     <!-- Duplicate items for seamless loop -->
-    <div aria-hidden="true"> Armstrong Foundjem, Ph.D., sMIEEE</div>
-    <div aria-hidden="true">Applied Research Scientist --  Mila</div>
+    <div aria-hidden="true">Armstrong Foundjem, Ph.D., SMIEEE</div>
+    <div aria-hidden="true">Queen's Computing, '22</div>
+    <div aria-hidden="true">Applied Research Scientist &mdash; Mila</div>
     <div aria-hidden="true">AI for Cybersecurity</div>
   </div>
 </div>
