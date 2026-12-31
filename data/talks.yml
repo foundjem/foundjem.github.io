@@ -88,3 +88,105 @@
     - Policy Engagement
     - Governance
     - Safety Benchmarks
+
+- title: "Release Synchronization in Software Ecosystems"
+  event: "ESEC/FSE 2021"
+  type: "Conference Talk"
+  status: "Delivered"
+  date: "November 2021"
+  year: "2021"
+  location: "Virtual"
+  venue_url: null
+  slides_url: null
+  video_url: "https://www.youtube.com/watch?v=U9OxhLkFypA&t=1s"
+  repo_url: null
+  abstract: "Empirical study of release synchronization strategies in the OpenStack ecosystem, identifying ten major release synchronization activities validated with senior practitioners."
+  tags:
+    - ESEC/FSE
+    - Software Ecosystems
+    - Release Engineering
+
+- title: "Onboarding vs. Diversity, Productivity and Quality — Empirical Study of the OpenStack Ecosystem"
+  event: "ICSE 2021"
+  type: "Conference Talk"
+  status: "Delivered"
+  date: "May 2021"
+  year: "2021"
+  location: "Virtual"
+  venue_url: null
+  slides_url: null
+  video_url: "https://www.youtube.com/watch?v=KFTtDWs4irY&t=3s"
+  repo_url: null
+  abstract: "Empirical study of onboarding practices in OpenStack and their relationship with diversity, productivity, and quality."
+  tags:
+    - ICSE
+    - Onboarding
+    - Software Ecosystems
+
+- title: "Broadcast vs. Unicast Review Technology: Does It Matter?"
+  event: "ICST 2017"
+  type: "Conference Talk"
+  status: "Delivered"
+  date: "March 2017"
+  year: "2017"
+  location: "Tokyo, Japan"
+  venue_url: null
+  slides_url: null
+  video_url: null
+  repo_url: null
+  abstract: "Empirical comparison of broadcast versus unicast code review technologies across five Apache projects."
+  tags:
+    - ICST
+    - Code Review
+    - Empirical SE
+
+- title: "Preventing Unconscious Biases (Toxicity) in Online Communities Using Large Language Models"
+  event: "OpenInfra Summit, Vancouver 2023"
+  type: "Talk"
+  status: "Delivered"
+  date: "June 2023"
+  year: "2023"
+  location: "Vancouver, Canada"
+  venue_url: "https://openinfra.dev/"
+  slides_url: null
+  video_url: "https://www.youtube.com/watch?v=ONgEAQDq590"
+  repo_url: null
+  abstract: "How large language and deep learning models can be used to predict and mitigate unconscious biases and toxicity in online communities."
+  tags:
+    - OpenInfra
+    - Bias
+    - LLMs
+
+- title: "Leveraging OpenInfra and Open Source GenAI to Address Climate Change"
+  event: "OpenInfra Summit, NA 2025"
+  type: "Talk"
+  status: "Delivered"
+  date: "February 2025"
+  year: "2025"
+  location: "Pasadena, USA"
+  venue_url: "https://openinfra.dev/"
+  slides_url: null
+  video_url: https://www.youtube.com/watch?v=9QjW3UnKuP0
+  repo_url: null
+  abstract: "How OpenInfra projects can leverage foundation models and agentic AI to improve contributor productivity, energy efficiency, and address climate change."
+  tags:
+    - OpenInfra
+    - GenAI
+    - Sustainability
+
+- title: "CHAOSScast"
+  event: "CHAOSScast (Co-Host)"
+  type: "Podcast"
+  status: "Delivered"
+  date: "2020–2022"
+  year: "2020"
+  location: "Virtual"
+  venue_url: "https://podcast.chaoss.community/hosts/foundjem-armstrong"
+  slides_url: null
+  video_url: "https://podcast.chaoss.community/hosts/foundjem-armstrong"
+  repo_url: null
+  abstract: "Co-host of the CHAOSScast podcast on open-source community health and metrics."
+  tags:
+    - CHAOSS
+    - Podcast
+    - Open Source

@@ -1,0 +1,8 @@
+{{- $type := .Get 0 | default "info" -}}
+{{- $icons := dict "info" "ℹ️" "warning" "⚠️" "danger" "🚨" "tip" "💡" -}}
+{{- $icon := index $icons $type | default "ℹ️" -}}
+
+<div class="callout callout-{{ $type }}">
+  <div class="callout-header">{{ $icon }} {{ $type | title }}</div>
+  <div class="callout-content">{{ .Inner | markdownify }}</div>
+</div>
