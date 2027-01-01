@@ -28,7 +28,7 @@ title: "Home"
   </div>
 
   <div class="bio-text">
-    <p class="bio-role">Applies AI Scientist (Mila &mdash; Polytechnique Montréal, &amp; Hydro-Québec) &bull; AI Safety &amp; Alignment,  AI  &amp;  Cybersecurity, Affective Computing. </p>
+    <p class="bio-role">Applied AI Scientist (Mila &mdash; Polytechnique Montréal) &bull; AI Safety, Alignment &amp; Cybersecurity, Affective Computing. </p>
   <div class="news-ticker" role="region" aria-label="Breaking news">
   <span class="news-ticker__badge">Breaking</span>
     <div class="marquee" aria-label="Announcements">
